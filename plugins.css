@@ -1,0 +1,305 @@
+/*
+ * ruTorrent Modern Theme 2025
+ * Plugins Styles
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ===== CONSOLES ===== */
+.tskconsole, .exconsole, .console, .starterConsole {
+    background: #0c0c14;
+    color: #e2e8f0;
+    font-family: 'SF Mono', Monaco, Consolas, monospace;
+    border: 1px solid #1e1e2d;
+    border-radius: 6px;
+}
+
+#tsk_btns input.Button {
+    margin: 0 3px;
+}
+
+#tsk_btns .scplay {
+    display: none;
+}
+
+.cCell {
+    color: #e2e8f0;
+}
+
+/* ===== DISK/QUOTA METERS ===== */
+#meter-disk-value, #qmeter-disk-value, #qmeter-band-value {
+    float: left;
+    border: none;
+    background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
+}
+
+#meter-disk-text, #qmeter-disk-text, #meter-band-text {
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    position: relative;
+    text-align: left;
+    float: left;
+    width: 0;
+    height: 0;
+    overflow: visible;
+    left: 40%;
+    font-size: 11px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    z-index: 1;
+}
+
+#meter-disk-holder, #qmeter-disk-holder, #meter-band-holder {
+    width: 100px;
+    height: 16px;
+    line-height: 16px;
+    border-right: none;
+    padding-left: 25px;
+    margin-left: 0;
+    background: url(./images/status_icons.png) no-repeat 3px -336px;
+}
+
+/* ===== CPU METER ===== */
+#meter-cpu-text {
+    position: absolute;
+    left: 65px;
+    top: 0;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    font-size: 11px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+}
+
+#meter-cpu-holder {
+    width: 100px;
+    height: 16px;
+    line-height: 16px;
+    border-right: none;
+    margin-left: 0;
+    padding-left: 25px;
+    background: url(./images/status_icons.png) no-repeat 3px -320px;
+}
+
+/* ===== GRAPHS ===== */
+div.graph_tab {
+    color: #e2e8f0;
+    border-color: #1e1e2d;
+    background-color: #0a0a0f;
+}
+
+/* ===== RSS DIALOGS ===== */
+div#tcreate div.dlg-header {
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+    border-bottom: none;
+    color: #fff;
+}
+
+div#dlgAddRSS {
+    background-color: #12121a;
+    border: 1px solid #2a2a3d;
+    border-radius: 8px;
+}
+
+div#dlgAddRSS-header, div#dlgAddRSS div.dlg-header {
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+    border-bottom: none;
+    color: #fff;
+}
+
+/* ===== LIST FOCUS ===== */
+.lf li input.TextboxFocus {
+    background-color: transparent;
+    color: #818cf8;
+}
+
+/* ===== PIECES CELLS ===== */
+.Cell0 { background-color: #1e1e2d; border: 1px solid #2a2a3d; }
+.Cell1 { background-color: #4f46e5; }
+.Cell2 { background-color: #5550e8; }
+.Cell3 { background-color: #5b5aeb; }
+.Cell4 { background-color: #6164ee; }
+.Cell5 { background-color: #676ef1; }
+.Cell6 { background-color: #6d78f4; }
+.Cell7 { background-color: #7382f7; }
+.Cell8 { background-color: #798cfa; }
+.Cell9 { background-color: #818cf8; }
+.CellA { background-color: #22c55e; }
+.CellB { background-color: #16a34a; }
+.CellC { background-color: #15803d; }
+.CellD { background-color: #166534; }
+.CellE { background-color: #14532d; }
+.CellF { background-color: #0f0f18; color: #e2e8f0; }
+
+#tCellNotSupported { text-align: center; }
+#tRowNotSupported { vertical-align: middle; color: #ef4444; }
+
+/* ===== RULES DIALOGS ===== */
+div#dlgEditRules-header, #dlgEditRatioRules-header, div#dlgEditRules div.dlg-header {
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%) !important;
+    border-bottom: none;
+    color: #fff;
+}
+
+div#dlgEditRules, div#dlgEditRatioRules {
+    width: 600px;
+}
+
+.lfc_rru, .lfc_rur { width: 250px; }
+.lf_rru, .lf_rur {
+    border: 1px solid #2a2a3d;
+    border-radius: 6px;
+    background-color: #1e1e2d;
+}
+
+#exratio_buttons1 input.Button { margin: 0 3px; }
+
+/* ===== AUTODL IRC ===== */
+#autodl-tb {
+    background: transparent url(./images/autodll-irc1.png) no-repeat center;
+}
+
+#autodl-tb:hover {
+    background: transparent url(./images/autodll-irc2.png) no-repeat center;
+}
+
+#autodl-multiselect-header {
+    background-image: url("./images/dlg-autodl-irc.gif");
+}
+
+/* ===== SCHEDULER ===== */
+.shieven { background: #0a0a0f; }
+.shiodd { background: #0c0c14; }
+
+/* ===== WEBUI TOGGLE ===== */
+div#webuiUpdateToggle.pause {
+    background: transparent url(./images/pauseui.png) no-repeat;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+div#webuiUpdateToggle.pause:hover {
+    background: transparent url(./images/pauseuih.png) no-repeat;
+    opacity: 1;
+}
+
+div#webuiUpdateToggle.resume {
+    background: transparent url(./images/playui.png) no-repeat;
+    opacity: 0.8;
+}
+
+div#webuiUpdateToggle.resume:hover {
+    background: transparent url(./images/playuih.png) no-repeat;
+    opacity: 1;
+}
+
+div#webuiRefresh {
+    background: transparent url(./images/refreshui.png) no-repeat;
+    opacity: 0.8;
+}
+
+div#webuiRefresh:hover {
+    background: transparent url(./images/refreshuih.png) no-repeat;
+    opacity: 1;
+}
+
+/* ===== LINK PLUGINS ===== */
+div#linkproxy {
+    background: transparent url(./images/proxy.png) no-repeat;
+    opacity: 0.8;
+}
+
+div#linkproxy:hover {
+    background: transparent url(./images/proxyh.png) no-repeat;
+    opacity: 1;
+}
+
+div#linklogs {
+    background: transparent url(./images/linklogs.png) no-repeat;
+    opacity: 0.8;
+}
+
+div#linklogs:hover {
+    background: transparent url(./images/linklogsh.png) no-repeat;
+    opacity: 1;
+}
+
+div#linkseedboxmanager {
+    background: transparent url(./images/seedboxmanager.png) no-repeat;
+    opacity: 0.8;
+}
+
+div#linkseedboxmanager:hover {
+    background: transparent url(./images/seedboxmanagerh.png) no-repeat;
+    opacity: 1;
+}
+
+div#plugin {
+    background: transparent url(./images/plugin.png) no-repeat;
+    opacity: 0.8;
+}
+
+div#plugin:hover {
+    background: transparent url(./images/pluginh.png) no-repeat;
+    opacity: 1;
+}
+
+/* ===== MAIL LAYOUT ===== */
+#maillayout #letterform table tr td { background: #0a0a0f; }
+#maillayout #replyform table tr td { background: #0a0a0f; }
+
+/* ===== CHAT ===== */
+div#chat {
+    background-image: url(./images/chat.png);
+    opacity: 0.8;
+}
+
+div#chat:hover {
+    background-image: url(./images/chat3.png);
+    opacity: 1;
+}
+
+div#tchat div.dlg-header {
+    background-image: url(./images/chat2.png);
+}
+
+#userlist, #chatselect, #chatarea, #chatselect option {
+    border: 1px solid #2a2a3d !important;
+    background-color: #1e1e2d !important;
+    border-radius: 6px !important;
+    color: #e2e8f0 !important;
+}
+
+/* ===== LOGOFF ===== */
+div#logoff {
+    background-image: url(./images/logoff.png);
+    opacity: 0.8;
+}
+
+div#logoff:hover {
+    background-image: url(./images/logoff3.png);
+    opacity: 1;
+}
+
+div#logoffDlg div.dlg-header {
+    background-image: url(./images/logoff2.png);
+}
+
+/* ===== NOTIFICATIONS ===== */
+.noty_alert, .noty_success {
+    color: #e2e8f0;
+    background: #12121a;
+    border: 1px solid #2a2a3d;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.noty_success {
+    border-left: 4px solid #22c55e;
+}
+
+.noty_alert {
+    border-left: 4px solid #ef4444;
+}

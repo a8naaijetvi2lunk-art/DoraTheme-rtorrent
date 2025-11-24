@@ -1,0 +1,194 @@
+/*
+ * ruTorrent Modern Theme 2025
+ * Stable (Table) Styles
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ===== TABLE BASE ===== */
+.stable {
+    border: none;
+    border-collapse: collapse;
+}
+
+.stable td {
+    padding: 2px;
+}
+
+/* ===== TABLE HEADER ===== */
+.stable-head {
+    color: #64748b;
+    background: #0f0f18;
+    border: none;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+div#tdcont .stable-head {
+    border: none;
+}
+
+div#tdcont .stable {
+    border: none;
+}
+
+.stable-head table tr {
+    background: transparent;
+    border: none;
+}
+
+.stable-head table tr td {
+    border: none;
+    border-right: 1px solid #1e1e2d !important;
+    border-bottom: 2px solid #6366f1 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    height: 32px;
+    line-height: 32px;
+    cursor: pointer;
+    color: #64748b;
+    padding: 0 12px;
+    transition: all 0.15s ease;
+}
+
+.stable-head table tr td:hover {
+    background: #1e1e2d;
+    color: #94a3b8;
+}
+
+.stable-head div.resz {
+    border: none;
+    background: transparent url(./images/s.gif) no-repeat scroll left center;
+}
+
+/* ===== TABLE BODY ===== */
+.stable-body {
+    background: #0a0a0f;
+    color: #e2e8f0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.stable-body td {
+    border-bottom: 1px solid #1e1e2d;
+    padding: 0 12px;
+}
+
+.stable-body td div {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    height: 18px !important;
+    line-height: 18px;
+    font-size: 12px;
+}
+
+/* ===== ROW ALTERNATING ===== */
+.stable-body tr {
+    height: 28px;
+    transition: background 0.1s ease;
+}
+
+.stable-body tr.odd td {
+    background: #0c0c14;
+}
+
+.stable-body tr.even td {
+    background: #0a0a0f;
+}
+
+div.stable-body table tbody tr.even td {
+    background: #0a0a0f;
+}
+
+div.stable-body table tbody tr.even td:nth-child(2n+1) {
+    color: #e2e8f0;
+}
+
+div.stable-body table tbody tr.even:nth-child(2n+1) td {
+    background: #0c0c14 !important;
+}
+
+div.stable-body table tbody tr.odd td {
+    background: #0c0c14 !important;
+}
+
+/* ===== ROW HOVER ===== */
+.stable-body tr:hover td {
+    background: #1a1a28 !important;
+}
+
+/* ===== ROW SELECTED ===== */
+.stable-body tr.selected td {
+    background: rgba(99, 102, 241, 0.15) !important;
+    color: #818cf8;
+    border-left: 3px solid #6366f1;
+}
+
+/* ===== HEADER MOVE ===== */
+.stable-move-header {
+    background: rgba(99, 102, 241, 0.3);
+    border: 1px solid #6366f1;
+    border-radius: 4px;
+}
+
+.gecko .stable-move-header {
+    background: rgba(99, 102, 241, 0.3);
+}
+
+.ie .stable-move-header {
+    background: rgba(99, 102, 241, 0.3);
+}
+
+.webkit .stable-move-header {
+    background: rgba(99, 102, 241, 0.3);
+}
+
+.stable-active-header {
+    border-color: #6366f1 !important;
+}
+
+.stable-separator-header {
+    background: #0f0f18;
+}
+
+/* ===== SCROLL POSITION ===== */
+.stable-scrollpos {
+    background: #0a0a0f;
+    height: 18px;
+    line-height: 18px;
+    border-bottom: 1px solid #1e1e2d;
+}
+
+.stable-scrollpos:nth-child(2n+1) {
+    background: #0c0c14;
+}
+
+/* ===== PROGRESS BAR (METER) ===== */
+.meter-value {
+    float: left;
+    border: none;
+    background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
+}
+
+.stable-body tr.selected span.meter-value {
+    color: #fff;
+}
+
+.meter-text {
+    line-height: 16px;
+    position: relative;
+    text-align: center;
+    float: left;
+    width: 0;
+    height: 0;
+    overflow: visible;
+    left: 40%;
+    font-size: 11px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    z-index: 1;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
